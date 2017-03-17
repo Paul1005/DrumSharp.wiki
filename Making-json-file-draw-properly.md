@@ -1,0 +1,1 @@
+using [mapshaper](http://www.mapshaper.org/) drag and drop the shp file or json file you wish to modify and then click the simplify button on the top right. Use the default option and drag the slider down to 0.0%. Then click export
